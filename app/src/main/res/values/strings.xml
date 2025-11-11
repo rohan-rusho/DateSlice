@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DateSlice</string>
+
+    <string-array name="interval_types">
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+
+</resources>
